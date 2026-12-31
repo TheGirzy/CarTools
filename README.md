@@ -35,6 +35,8 @@ Open the folder in Android Studio with JDK 17, or run:
 ./gradlew :app:testDebugUnitTest :app:connectedDebugAndroidTest
 ```
 
+The release build is for 64-bit phones (arm64). The debug build also runs on 32-bit phones and emulators.
+
 A signed release needs a `keystore.properties` in the root folder with `storeFile`, `storePassword`, `keyAlias` and `keyPassword`. Keep that file and the key out of Git.
 
 ## Where things are
