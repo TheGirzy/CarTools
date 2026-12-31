@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Odo</string>
+    <string name="shortcut_business">Business drive</string>
+    <string name="shortcut_private">Private drive</string>
+    <string name="shortcut_find">Find my car</string>
+</resources>

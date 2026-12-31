@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="business" android:enabled="true" android:icon="@drawable/ic_business" android:shortcutShortLabel="@string/shortcut_business">
+        <intent android:action="app.odo.START_BUSINESS" android:targetPackage="app.odo.cartools" android:targetClass="app.odo.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="private" android:enabled="true" android:icon="@drawable/ic_private" android:shortcutShortLabel="@string/shortcut_private">
+        <intent android:action="app.odo.START_PRIVATE" android:targetPackage="app.odo.cartools" android:targetClass="app.odo.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="find" android:enabled="true" android:icon="@drawable/ic_find" android:shortcutShortLabel="@string/shortcut_find">
+        <intent android:action="app.odo.FIND_CAR" android:targetPackage="app.odo.cartools" android:targetClass="app.odo.MainActivity" />
+    </shortcut>
+</shortcuts>
